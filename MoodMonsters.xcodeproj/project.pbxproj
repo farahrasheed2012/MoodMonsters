@@ -1,0 +1,326 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		M10001 /* MoodMonstersApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = M20001 /* MoodMonstersApp.swift */; };
+		M10002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M20002 /* ContentView.swift */; };
+		M10003 /* Emotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = M20003 /* Emotion.swift */; };
+		M10004 /* MonsterFeatures.swift in Sources */ = {isa = PBXBuildFile; fileRef = M20004 /* MonsterFeatures.swift */; };
+		M10005 /* MonsterGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = M20005 /* MonsterGenerator.swift */; };
+		M10006 /* MonsterStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = M20006 /* MonsterStorage.swift */; };
+		M10007 /* MonsterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M20007 /* MonsterView.swift */; };
+		M10008 /* EmotionSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M20008 /* EmotionSelectionView.swift */; };
+		M10009 /* MonsterDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M20009 /* MonsterDisplayView.swift */; };
+		M10010 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M20010 /* GalleryView.swift */; };
+		M10011 /* ViewSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = M20011 /* ViewSnapshot.swift */; };
+		M10012 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = M20012 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		M00001 /* Mood Monsters.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Mood Monsters.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		M20001 /* MoodMonstersApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodMonstersApp.swift; sourceTree = "<group>"; };
+		M20002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		M20003 /* Emotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Emotion.swift; sourceTree = "<group>"; };
+		M20004 /* MonsterFeatures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonsterFeatures.swift; sourceTree = "<group>"; };
+		M20005 /* MonsterGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonsterGenerator.swift; sourceTree = "<group>"; };
+		M20006 /* MonsterStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonsterStorage.swift; sourceTree = "<group>"; };
+		M20007 /* MonsterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonsterView.swift; sourceTree = "<group>"; };
+		M20008 /* EmotionSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmotionSelectionView.swift; sourceTree = "<group>"; };
+		M20009 /* MonsterDisplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonsterDisplayView.swift; sourceTree = "<group>"; };
+		M20010 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		M20011 /* ViewSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewSnapshot.swift; sourceTree = "<group>"; };
+		M20012 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		M20013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		M0F001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		M03001 = {
+			isa = PBXGroup;
+			children = (
+				M03002 /* MoodMonsters */,
+				M03010 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		M03002 /* MoodMonsters */ = {
+			isa = PBXGroup;
+			children = (
+				M20001 /* MoodMonstersApp.swift */,
+				M03003 /* Models */,
+				M03004 /* Services */,
+				M03005 /* Views */,
+				M03006 /* Utilities */,
+				M20012 /* Assets.xcassets */,
+				M20013 /* Info.plist */,
+			);
+			path = MoodMonsters;
+			sourceTree = SOURCE_ROOT;
+		};
+		M03003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				M20003 /* Emotion.swift */,
+				M20004 /* MonsterFeatures.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		M03004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				M20005 /* MonsterGenerator.swift */,
+				M20006 /* MonsterStorage.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		M03005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				M20002 /* ContentView.swift */,
+				M20007 /* MonsterView.swift */,
+				M20008 /* EmotionSelectionView.swift */,
+				M20009 /* MonsterDisplayView.swift */,
+				M20010 /* GalleryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		M03006 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				M20011 /* ViewSnapshot.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		M03010 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				M00001 /* Mood Monsters.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		M0D001 /* Mood Monsters */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = M0C003 /* Build configuration list for PBXNativeTarget "Mood Monsters" */;
+			buildPhases = (
+				M0E001 /* Sources */,
+				M0F001 /* Frameworks */,
+				M0E002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Mood Monsters";
+			productName = "Mood Monsters";
+			productReference = M00001 /* Mood Monsters.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		M0B001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = M0C001 /* Build configuration list for PBXProject "MoodMonsters" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = M03001;
+			productRefGroup = M03010 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				M0D001 /* Mood Monsters */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		M0E002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				M10012 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		M0E001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				M10001 /* MoodMonstersApp.swift in Sources */,
+				M10002 /* ContentView.swift in Sources */,
+				M10003 /* Emotion.swift in Sources */,
+				M10004 /* MonsterFeatures.swift in Sources */,
+				M10005 /* MonsterGenerator.swift in Sources */,
+				M10006 /* MonsterStorage.swift in Sources */,
+				M10007 /* MonsterView.swift in Sources */,
+				M10008 /* EmotionSelectionView.swift in Sources */,
+				M10009 /* MonsterDisplayView.swift in Sources */,
+				M10010 /* GalleryView.swift in Sources */,
+				M10011 /* ViewSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		M0C004 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		M0C005 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		M0C006 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = YTY564XJWX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoodMonsters/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moodmonsters.app;
+				PRODUCT_NAME = "Mood Monsters";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		M0C007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = YTY564XJWX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoodMonsters/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moodmonsters.app;
+				PRODUCT_NAME = "Mood Monsters";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		M0C001 /* Build configuration list for PBXProject "MoodMonsters" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				M0C004 /* Debug */,
+				M0C005 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		M0C003 /* Build configuration list for PBXNativeTarget "Mood Monsters" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				M0C006 /* Debug */,
+				M0C007 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = M0B001 /* Project object */;
+}
